@@ -3,8 +3,7 @@ class PimPage {
     constructor(page) {
 
         this.page = page;
-
-        // PIM menu
+         // PIM menu
         this.pimMenu = page.getByText('PIM', { exact: true });
 
         // Employee Name
